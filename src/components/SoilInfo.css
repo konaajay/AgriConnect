@@ -1,0 +1,84 @@
+.soil {
+  padding: 2rem;
+  background-color: #f0f9f4;
+  font-family: Arial, sans-serif;
+  color: #2e7d32;
+}
+
+.soil h2 {
+  font-size: 2rem;
+  margin: 1.5rem 0 1rem;
+  text-align: center;
+}
+
+.soil__text {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 900px;
+  margin: 0 auto 1.5rem;
+  text-align: left;
+  color: #333;
+}
+
+.soil__list {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 900px;
+  margin: 0 auto 1.5rem;
+  text-align: left;
+  padding-left: 1.5rem;
+  color: #444;
+}
+
+.soil__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+}
+
+.soil__card {
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  color: #2e7d32;
+}
+
+.soil__card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #388e3c;
+}
+
+.soil__card p {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.read-more-btn {
+  margin-left: 0.5rem;
+  background-color: #a5d6a7;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #1b5e20;
+}
+
+.read-more-btn:hover {
+  background-color: #81c784;
+}
+
+@media (max-width: 600px) {
+  .soil h2 {
+    font-size: 1.5rem;
+  }
+
+  .soil_text, .soillist, .soil_card p {
+    font-size: 0.95rem;
+  }
+}
