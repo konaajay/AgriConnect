@@ -1,0 +1,121 @@
+.cart-item {
+  display: flex;
+  align-items: center;
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.cart-item-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  background-color: #fff; /* ensures visibility on dark bg */
+}
+
+.cart-item-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.item-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.item-price {
+  font-size: 1rem;
+  color: #00bfff;
+  margin-bottom: 10px;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-qty {
+  width: 32px;
+  height: 32px;
+  background-color: #333;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: #fff;
+  transition: background-color 0.2s;
+}
+
+.btn-qty:hover {
+  background-color: #555;
+}
+
+.quantity {
+  font-weight: bold;
+  min-width: 25px;
+  text-align: center;
+}
+
+.btn-remove {
+  background-color: #ff4d4d;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-left: auto;
+}
+
+.btn-remove:hover {
+  background-color: #e60000;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .btn-remove {
+    margin-top: 10px;
+    margin-left: 0;
+  }
+}
+/* Quantity pop animation */
+@keyframes popAnim {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}
+
+.quantity.pop {
+  animation: popAnim 0.3s ease-in-out;
+}
+/* Shrink + fade-out animation for removing item */
+@keyframes removeAnim {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.8);
+    height: 0;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.cart-item.remove-animate {
+  animation: removeAnim 0.3s forwards;
+}

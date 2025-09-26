@@ -1,0 +1,96 @@
+/* ExpertQueryForm.css */
+
+/* Container styling */
+.expert-query-form {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #1b2a1b; /* dark green background */
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  color: #f0fdf4; /* light text */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Headings */
+.expert-query-form h2,
+.expert-query-form h3 {
+  color: #a4de02; /* neon green accent */
+  margin-bottom: 1rem;
+}
+
+/* Inputs and textarea */
+.expert-query-form input,
+.expert-query-form textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1rem;
+  border: 2px solid #3c6e3c; /* slightly lighter green */
+  border-radius: 8px;
+  background: #1f3a1f;
+  color: #f0fdf4;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.expert-query-form input:focus,
+.expert-query-form textarea:focus {
+  outline: none;
+  border-color: #a4de02;
+  box-shadow: 0 0 8px #a4de02;
+}
+
+/* Checkbox styling */
+.expert-query-form label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.8rem;
+  font-weight: 500;
+  color: #cdebb0;
+}
+
+.expert-query-form input[type="checkbox"] {
+  margin-right: 0.6rem;
+  width: 18px;
+  height: 18px;
+  accent-color: #3c8355;
+}
+
+
+
+/* Message alert */
+.expert-query-form .message {
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color: #ffd700; /* gold alert color */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .expert-query-form {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+
+  .expert-query-form button {
+    width: 100%;
+  }
+}
+.expert-query-form button {
+  padding: 0.8rem 2rem;
+  background: #a4de02; /* neon green */
+  border: none;
+  border-radius: 8px;
+  color: #1b2a1b; /* dark text */
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.expert-query-form button:hover {
+  background: #8bcf00;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}

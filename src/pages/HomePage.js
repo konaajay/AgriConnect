@@ -1,7 +1,7 @@
 import React from "react";
-import "./HomeSection.css";
+import "./HomePage.css";
 
-const HomeSection = () => {
+const HomePage = () => {
   return (
     <section className="home" id="home">
       <div className="home__content">
@@ -26,4 +26,4 @@ const HomeSection = () => {
   );
 };
 
-export default HomeSection;
+export default HomePage;
